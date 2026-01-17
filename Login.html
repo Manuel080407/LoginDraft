@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Barangay Document Generator - Login</title>
+    <!-- ayaw gumana pag name lang ng font nilalagay ko HAHSYDUILGAVFOIUSYDV -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet"> 
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', ;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: url('https://www.shutterstock.com/image-photo/city-street-road-blurry-background-600nw-2313409455.jpg');
+            background-size: cover;
+            background-repeat: repeat;
+            background-size: 100% 100%;
+        }
+
+        .login-container {
+            background-color: #ffffff;
+            padding: 40px 60px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            color: #111184;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #969696;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #F5C400;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e0b300;
+        }
+
+        .error {
+            color: red;
+            margin-top: 10px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+    <h1>Login</h1>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Confirm</button>
+    <p class="error" id="error-msg">Username or password is incorrect! Please try again.</p>
+</div>
+
+<script>
+    
+    const correctUsername = "admin";
+    const correctPassword = "12345";
+
+    function login() {
+        const username = document.getElementById("username").value;
+        const password = document.getElementById("password").value;
+        const errorMsg = document.getElementById("error-msg");
+
+        if(username === correctUsername && password === correctPassword) {
+            
+            window.location.href = "choose.html"; //name ng file na ginawa namin ni kyle
+        } else {
+            errorMsg.style.display = "block"; 
+        }
+    }
+</script>
+
+</body>
+</html>

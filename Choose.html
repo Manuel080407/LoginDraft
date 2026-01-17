@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Barangay Document Generator</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        html, body {
+            height: 100%;
+            background-color: #ffffff;
+            color: #000;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            width: 100%;
+            background-color: #dcdbdb;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 2rem;
+        }
+
+        .logout {
+            background-color: maroon;
+            color: #ffffff;
+            border: none;
+            padding: 15px 30px;
+            font-weight: 700;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s, color 0.3s;
+            font-size: 1.5rem;
+        }
+
+        .logout:hover {
+            color: #fff;
+            background-color: #9b0808;
+        }
+
+        .container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            padding: 40px 80px;
+            gap: 40px;
+        }
+
+        .container h2 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .documents {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 30px;
+        }
+
+        .doc {
+            font-size: 3rem;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+            background-color: #cccccc;
+            text-decoration: none;
+            color: #000;
+            display: inline-block;
+            transition: color 0.3s, background-color 0.3s;
+            padding: 5px 0;
+            border-radius: 3px;
+        }
+
+        .doc:hover {
+            color: #fff;
+            background-color: #031273;
+        }
+
+        /* Footer styling */
+        .footer {
+            width: 100%;
+            background-color: #bfbfbf;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1rem;
+        }
+
+        .footer-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-group img {
+            width: 1.5rem;
+            height: 1.5rem;
+            object-fit: cover;
+        }
+
+        .footer-group span {
+            color: #4d4d4d;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Barangay Balintawak, Lipa City</h1>
+        <button class="logout">LOG OUT</button>
+    </header>
+
+    <main class="container">
+        <h2>Anong dokumento ang kailangan?</h2>
+
+        <div class="documents">
+            <a class="doc" href="clearance.html">Clearance</a>
+            <a class="doc" href="business-permit.html">Business Permit</a>
+            <a class="doc" href="residency.html">Residency</a>
+            <a class="doc" href="indigency.html">Indigency</a>
+            <a class="doc" href="no-income.html">No Income / Low Income</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-group">
+            <a href="https://example.com/page1" target="_blank">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtpbayaeg2byBZlTKEZ3WEINIpzPxGWjwleA&s" alt="Image 1">
+            </a>
+            <a href="https://example.com/page2" target="_blank">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmVADvGeC6zZdYE-4S39p8Oqz3zflCVb9kGQ&s" alt="Image 2">
+            </a>
+            <span>Powered by COM251 NSTP GROUP | ABOUT US</span>
+            <a href="https://example.com/page3" target="_blank">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQqITnEMT9VZb4jLk0BaAOXf9i_MbUP1asGQ&s" alt="Image 3">
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
